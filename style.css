@@ -1,6 +1,8 @@
     body{
         margin: 0;
-        background-color:aqua;
+        *{
+         font-family:Arial, Helvetica, sans-serif;
+        }
         
       
     }
@@ -41,7 +43,9 @@
         .content{
          margin-top: 0px;
         height:30px;
-        background-color:darkgrey;
+        background-color: whitesmoke;
+        border: 2px solid whitesmoke;
+        
 
         }
         
@@ -50,21 +54,24 @@
      }  
      .menu{
         float: left;
-
-        background-color: blue;
-        height: 700px;
-        width: 180px;
+        padding-left: 10px;
+        background-color:blue;
+        height: 737px;
+        width: 220px;
         color: white;
+
        
      }
      .body{
         color: rgba(10, 9, 9, 0.959);
         padding: 10px;
+        
      }
      h1{
         padding: 10px;
         display: flex;
         margin-top:0px;
+        margin-bottom: 20px;
      }
      p{
         margin-top: -30px;
@@ -75,11 +82,12 @@
      }
     .card{
        
-        width: 200px;
-        background-color: rgb(243, 227, 227);
+        width: 250px;
+        height: 150px;
+        background-color:rgba(236, 230, 230, 0.783);
         border-radius: 10px;
-        border: 1px solid whitesmoke;
-        margin-top: 20px;
+        border: 2px ;
+        margin-top :-20px;
         padding: 12px;
        margin-right: 15px;
        margin-left: 17px;
@@ -92,19 +100,21 @@
      }
      p{
         margin-left: -10px;
-        padding-right:15px;
-        font-size: 15px;
+        padding-right:10px;
+        padding-top: 25px; 
+
      }
     
    .box2{
-    width: 850px;
-    height: 250px;
-     background-color: rgb(243, 227, 227);
+        width: 1100px;
+        height: 300px;
+        background-color: rgba(236, 230, 230, 0.783);
         border-radius: 10px;
         border: 1px solid whitesmoke;
         margin-top: 20px;
         padding: 15px;
         margin-left: 17px;
+        margin-bottom: 40px;
        
        
    }
@@ -118,47 +128,48 @@
  li{
     margin-bottom: 15px;
     padding-right: 0px;
-   
-   
  }
- p2{
-    color: darkgrey;
+ span{
+    color:rgb(151, 148, 148);
  }
  .foot{
-     padding:10px;
-     margin-top: 60px;
-            height:30px; 
-        background-color: blue;
+   background-color: blue;
+   height:40px;
+   margin-top: 40px;
+   padding: 10px;
+   padding-left: 3px;
+   
+  
+ }
+ 
+
+ #footer{
+    float: right;
+    color: darkgrey;
+    margin-top:-2px;
+    height:30px;
+    margin-right: 10px;
+    padding: 10px;
+ }
+ #element{
+   float:left;
+   font-size: medium;
+   color: darkgray;
+   padding-top: -10px;
+   margin-left: 30px;
+
+ }
+    
+        
        
- }
- #privacy{
+ 
 
-   float:right;
-            color: darkgrey;
-            font-size: small;
-            margin-right: 10px;
 
+ 
+
+ 
             
             
- }
- #Terms{
- float:right;
-            color: darkgrey;
-            font-size: small;
-            margin-right: 10px;
- }
- #Help{
-     float:right;
-            color: darkgrey;
-            font-size: small;
-            margin-right: 10px;
- }
- #Contact{
-     float:right;
-            color: darkgrey;
-            font-size: small;
-            margin-right: 10px;
- }
   
    
    
